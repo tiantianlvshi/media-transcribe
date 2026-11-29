@@ -1,0 +1,6 @@
+# 已在 macOS arm64 / Python 3.13 实测通过的版本
+# sherpa-onnx 固定版本：其 API 在 1.x 小版本间有变动，跨版本可能报错
+sherpa-onnx==1.13.8
+numpy>=1.24
+soundfile>=0.12
+python-docx>=1.1

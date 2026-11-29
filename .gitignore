@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 转写产物
+*.wav
+*.mp4
+*.mkv
+*.m4a
+*_转写稿.md
+*_转写稿.docx
+
+# 系统文件
+.DS_Store
+Thumbs.db
